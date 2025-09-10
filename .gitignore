@@ -1,0 +1,16 @@
+# Environment files
+.env
+config.local.php
+
+# Vendor directory
+/vendor/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cache files
+*.cache
